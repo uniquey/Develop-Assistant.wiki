@@ -1,5 +1,5 @@
 有些实用组件，包括图片廊、百度地图、日历组件等
-另外还有touch组件，在app及微信h5等
+另外还有touch组件，在app及微信h5等，初测这款移动端比bootstrap实用
 主页：http://amazeui.org/
 
 特点：
